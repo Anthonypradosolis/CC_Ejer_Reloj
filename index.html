@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@js-temporal/polyfill/dist/index.umd.js"></script>
+    <title>Reloj Alarma</title>
+  </head>
+  <body>
+    <div id="reloj">00:00:00</div>
+
+  <!-- Fecha completa -->
+  <div id="fecha">--</div>
+    <p id="fechas"></p>
+    <label for="alarma">Hora de alarma:</label>
+    <input type="time" id="alarma" />
+    <button id="activar-alarma">Activar Alarma</button>
+  <hr />
+  <!-- Cuenta atrás -->
+  <label for="hora-fin">Hora Fin (Cuenta atrás):</label>
+  <input type="time" id="hora-fin" />
+  <button id="iniciar-cuenta">Iniciar Cuenta</button>
+  <button id="detener-cuenta">Detener Cuenta</button>
+  <div id="cuenta">00:00</div>
+    <audio
+      id="sonido"
+      src="assets/alarma.mp3"
+    ></audio>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
+
+
+<!--
+Cuenta Atras
+Definir un input "Hora Fin"
+Calcular la diferencia entre "Hora Fin" y "Hora Actual" 
+monstrandole al usuario. los minutos y segundos que quedan.
+Mostrar fecha
+Copia la funcionalidad de la pagina web reloj-alarma: 
+muestra el dia de la semana, dia del mes , mes y año
+-->
